@@ -1,0 +1,77 @@
+/* ====== PANEL Y TABLA ====== */
+.panel {
+  border-radius: 6px;
+  border-color: #ddd;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.panel-heading {
+  background: #f5f5f5;
+  border-bottom: 1px solid #ddd;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.table {
+  margin-bottom: 0;
+}
+
+.table th {
+  background-color: #f8f8f8;
+  text-align: left;
+}
+
+.table-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.table-actions form {
+  display: inline-block;
+  margin: 0;
+}
+
+/* ====== FORMULARIO DE BÚSQUEDA ====== */
+.toolbar {
+  margin-bottom: 20px;
+}
+
+.toolbar .input-group input {
+  height: 45px;
+  font-size: 16px;
+}
+
+.toolbar .btn-lg {
+  padding: 10px 16px;
+  font-size: 16px;
+}
+
+/* ====== PAGINACIÓN ====== */
+.pagination {
+  margin: 20px 0;
+}
+
+.pagination > li > a,
+.pagination > li > span {
+  color: #58b7ff;
+}
+
+.pagination > .active > a,
+.pagination > .active > span {
+  background-color: #58b7ff;
+  border-color: #58b7ff;
+}
+
+/* --- tablas centradas y sin overflow global --- */
+.container-narrow { max-width:1200px; margin:110px auto 40px; padding:0 15px; }
+html, body { overflow-x: hidden; }
+
+.table thead th { background:#fff; }   /* si usas thead sticky */
+.table td, .table th { vertical-align: top; }
+
+/* Tabla compacta y fija para que ajuste dentro del panel centrado */
+.table-fixed { table-layout: fixed; width: 100%; }
+.table-compact > thead > tr > th,
+.table-compact > tbody > tr > td { padding: 6px 8px; font-size: 13px; }
+.wrap { white-space: normal; word-break: break-word; hyphens: auto; }

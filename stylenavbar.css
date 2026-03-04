@@ -1,0 +1,56 @@
+/* ====== ESTRUCTURA BASE ====== */
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.navbar-cea {
+    background-color: #337ab7 !important;
+    border-color: #2e6da4 !important;
+}
+
+/* color de texto */
+.navbar-cea .navbar-title,
+.navbar-cea .navbar-links > li > a {
+    color: #fff !important;
+}
+
+/* hover */
+.navbar-cea .navbar-links > li > a:hover {
+    background-color: #2e6da4 !important;
+}
+
+/* Especificidad para pisar Bootstrap */
+.navbar-cea .navbar-brand-center {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.navbar-cea .nav.nav-pills > li > a {
+    color: #fff !important;
+    background-color: transparent !important;
+}
+
+.navbar-cea .nav.nav-pills > li.active > a {
+    background-color: #2e6da4 !important;
+    color: #fff !important;
+}
+
+/* Contenido principal debe crecer */
+.main-content {
+  flex: 1;
+}
+
+/* ====== FOOTER ====== */
+.footer-custom {
+  background: #58b7ff;
+  color: #fff;
+  padding: 32px 0;
+  text-align: center;
+  box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+}

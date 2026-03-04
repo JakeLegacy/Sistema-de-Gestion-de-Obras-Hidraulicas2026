@@ -1,0 +1,42 @@
+/* ====== BASE GENERAL ====== */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: #333;
+  background: linear-gradient(to right, #e2e2e2, #c9d6ff);
+  padding-top: 120px;
+}
+
+.welcome-container {
+    margin-top: 140px;
+    padding: 40px 20px;
+}
+
+.welcome-mascot {
+    height: 50vh;   /* 50% del alto visible */
+    width: auto;
+    transition: transform 0.3s ease;
+}
+
+.welcome-mascot:hover {
+    transform: scale(1.1);
+}
+
+.welcome-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #003366;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.welcome-subtitle {
+    font-size: 20px;
+    color: #555;
+    font-weight: 400;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}

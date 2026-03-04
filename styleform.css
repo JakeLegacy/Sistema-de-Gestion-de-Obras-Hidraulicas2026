@@ -1,0 +1,206 @@
+/* =======================================================
+   ESTILOS PARA INICIAR SESIÓN (index.php)
+   Aislado del dashboard. No depende de Bootstrap.
+   ======================================================= */
+
+/* ====== FUENTES ====== */
+@font-face {
+  font-family: "Alatsi";
+  src: url("./Fonts/Alatsi/Alatsi-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url("./Fonts/Roboto/Roboto-VariableFont_wdth,wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-stretch: 75% 125%;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url("./Fonts/Roboto/Roboto-Italic-VariableFont_wdth,wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-stretch: 75% 125%;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Teachers";
+  src: url("./Fonts/Teachers/Teachers-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Teachers";
+  src: url("./Fonts/Teachers/Teachers-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ====== VARIABLES Y RESETEO ====== */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+/* ====== BASE GENERAL ====== */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: #333;
+  background: linear-gradient(to right, #e2e2e2, #c9d6ff);
+}
+
+:root{
+  --primary: #58b7ff;
+  --text-on-primary: #fff;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;   /* sticky footer */
+    color: #333;
+    background: linear-gradient(to right, #e2e2e2, #c9d6ff);
+    font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+    line-height: 1.4;
+}
+
+/* ====== CONTENEDOR GENERICO ====== */
+.container{
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* ====== MAIN / FORMULARIOS ====== */
+main{ 
+  flex: 1;
+  display: grid;
+  place-items: center;
+  padding-top: 0;
+  padding: 24px 0;
+}
+
+.FormContainer{
+  width: 100%;
+  max-width: 480px;
+  margin: 0 16px;
+}
+
+.form-box{
+  width: 100%;
+  padding: 100px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,.1);
+  display: none;
+}
+
+.form-box.active{ 
+    display:block; 
+}
+
+h2 {
+  font-size: 32px;
+  text-align: center;
+  margin: 0 0 16px;
+}
+
+/* Inputs y selects */
+input, select{
+  width: 100%;
+  padding: 12px;
+  background: #eee;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+/* Botón principal */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #7494ec;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #fff;
+  font-weight: 500;
+  margin-bottom: 16px;
+  transition: background .2s ease;
+}
+button:hover { background: #6884d3; }
+
+/* Textos bajo el formulario */
+.form-box p {
+  font-size: 14.5px;
+  text-align: center;
+  margin: 0 0 10px;
+}
+.form-box p a {
+  color: #7494ec;
+  text-decoration: none;
+}
+.form-box p a:hover { text-decoration: underline; }
+
+/* Mensajes de error */
+.error-message {
+  padding: 12px;
+  background: #f8d7da;
+  border-radius: 6px;
+  font-size: 16px;
+  color: #a42834;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.FormLayout {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 100px;
+    flex-wrap: wrap;
+}
+
+.ImageSide img {
+    max-width: 400px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.FormContainer {
+    min-width: 350px;
+}
+
+.ImageSide img {
+    max-width: 400px;
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+
+/* ====== FOOTER ====== */
+footer .container{
+  text-align: center;
+  padding: 12px 0;
+}
+footer{
+  background: var(--primary);
+  color: var(--text-on-primary);
+  box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+}
+footer p{ margin: 0; font-size: 15px; }

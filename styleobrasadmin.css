@@ -1,0 +1,174 @@
+/* =======================================================
+   OBRAS – estilos propios (scope: body.obras-admin)
+   Limpio, centrado y sin overflow lateral
+   ======================================================= */
+
+/* ====== BASE / LAYOUT ====== */
+body.obras-admin {
+  background: linear-gradient(to right, #e2e2e2, #c9d6ff);
+  color: #333;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  padding-top: 120px;            /* por navbar fija */
+  overflow-x: hidden;            /* evita scroll global horizontal */
+}
+
+.obras-admin .container-narrow {
+  max-width: 1100px;
+  margin: 110px auto 40px;       /* respeta navbar + centrado */
+  padding: 0 15px;               /* compensa .row de Bootstrap */
+}
+
+/* ====== NAVBAR (ajuste suave, no interfiere con otros) ====== */
+.obras-admin .navbar-cea {
+  background-color: #58b7ff;
+  border: none;
+  box-shadow: 0 2px 5px rgba(0,0,0,.15);
+}
+.obras-admin .navbar-title { color: #fff; }
+
+/* ====== TOOLBAR / BUSCADOR ====== */
+.obras-admin .toolbar { margin: 15px 0 20px; }
+.obras-admin .toolbar .input-group input {
+  height: 45px;
+  font-size: 16px;
+}
+.obras-admin .toolbar .btn-lg {
+  padding: 10px 16px;
+  font-size: 16px;
+}
+
+/* ====== PANEL / TARJETA DE TABLA ====== */
+.obras-admin .panel {
+  border-radius: 6px;
+  border-color: #ddd;
+  box-shadow: 0 1px 3px rgba(0,0,0,.1);
+  overflow: hidden;                      /* evita “sangrado” lateral */
+}
+.obras-admin .panel-heading {
+  background: #f5f5f5;
+  border-bottom: 1px solid #ddd;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+/* ====== TABLA ====== */
+/* Tabla fija para que ajuste al ancho del panel */
+.obras-admin .table-fixed {
+  table-layout: fixed;
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 0;
+}
+.obras-admin .table-fixed thead th,
+.obras-admin .table-fixed tbody td {
+  box-sizing: border-box;
+  padding: 6px 8px;
+  font-size: 13px;
+  vertical-align: top;    /* corta palabras largas */
+  white-space: normal;        /* permite varias líneas */
+}
+
+/* Cabecera clara y legible */
+.obras-admin .table-fixed thead th {
+  background: #f8f8f8;
+  text-align: left;
+}
+
+/* Opcional: fila rayada más suave */
+.obras-admin .table-striped > tbody > tr:nth-of-type(odd) {
+  background-color: #fafafa;
+}
+
+/* Celdas de badges/botones en línea */
+.obras-admin .table-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.obras-admin .table-actions form { margin: 0; display: inline-block; }
+
+/* ====== PAGINACIÓN ====== */
+.obras-admin .pagination { margin: 20px 0; }
+.obras-admin .pagination > li > a,
+.obras-admin .pagination > li > span { color: #58b7ff; }
+.obras-admin .pagination > .active > a,
+.obras-admin .pagination > .active > span {
+  background-color: #58b7ff;
+  border-color: #58b7ff;
+}
+
+/* ====== FOOTER ====== */
+.obras-admin .footer-custom {
+  background: #58b7ff;
+  color: #fff;
+  padding: 12px 0;
+  margin-top: 30px;
+  text-align: center;
+  box-shadow: 0 -2px 5px rgba(0,0,0,.1);
+}
+.obras-admin .footer-custom p { margin: 0; font-size: 15px; }
+
+/* ====== BOTONES (tono CEA) ====== */
+.obras-admin .btn-primary {
+  background-color: #58b7ff;
+  border-color: #58b7ff;
+}
+.obras-admin .btn-primary:hover {
+  background-color: #3fa5ef;
+  border-color: #3fa5ef;
+}
+.obras-admin .btn-success {
+  background-color: #5cb85c;
+  border-color: #4cae4c;
+}
+
+/* ====== GRID – tabla centrada ====== */
+/* Usa este wrap en el HTML:
+   <div class="row">
+     <div class="col-xs-12 col-md-10 col-lg-8 col-md-offset-1 col-lg-offset-2"> ... </div>
+   </div>
+*/
+.obras-admin .center-row { margin-left: -15px; margin-right: -15px; }
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 992px) {
+  body.obras-admin { padding-top: 130px; }
+  .obras-admin .table-fixed thead th,
+  .obras-admin .table-fixed tbody td { font-size: 12px; padding: 6px; }
+}
+@media (max-width: 768px) {
+  body.obras-admin { padding-top: 260px; } /* navbar más alta en móvil */
+  .obras-admin .container-narrow { margin-top: 20px; }
+}
+
+
+
+.obras-admin .container-narrow {
+  max-width: 1400px;          /* aumentado para más espacio horizontal */
+  margin: 110px auto 40px;
+  padding: 0 15px;
+}
+
+/* Wrapper que permite scroll horizontal cuando la tabla es más ancha que el contenedor */
+.obras-admin .table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Permite que la tabla crezca y no se compacte tanto */
+.obras-admin .table-fixed {
+  table-layout: auto;      /* deja que las columnas ajusten según contenido */
+  min-width: 1400px;       /* fuerza más ancho horizontal antes de wrap */
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 0;
+}
+
+/* aumenta algo el padding para respiración */
+.obras-admin .table-fixed thead th,
+.obras-admin .table-fixed tbody td {
+  padding: 10px 12px;
+  font-size: 13px;
+  vertical-align: top;
+  white-space: normal;
+}
